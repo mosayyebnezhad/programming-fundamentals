@@ -1,0 +1,7 @@
+run:
+	gcc main.c -o main && ./main && rm ./main
+
+
+build:
+	gcc main.c -o app
+
