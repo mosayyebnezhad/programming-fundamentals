@@ -7,7 +7,12 @@
 
 int main()
 {
-    int x[] = {1, 2, 34};
-    printf("%p\n", x);
-}
 
+    // int x[column][row];
+
+
+
+
+
+
+}

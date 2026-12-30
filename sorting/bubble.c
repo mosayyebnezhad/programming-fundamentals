@@ -1,10 +1,14 @@
 /*
- bubble sorting
+    Bubble Sort
 
-    worst case O(n^2)
+    Best case    : O(n^2)
+    Average case : O(n^2)
+    Worst case   : O(n^2)
 
-    best case O(n)
+    Space complexity: O(1)
 */
+
+
 #include <stdio.h>
 
 int main()

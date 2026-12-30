@@ -1,45 +1,23 @@
 /*
- insertion sorting
+    Merge Sort
 
-    worst case O(n^2)
+    Best case    : O(n log n)
+    Average case : O(n log n)
+    Worst case   : O(n log n)
 
-    best case O(n)
+    Space complexity: O(n)   — نیاز به آرایهٔ کمکی
 */
+
 #include <stdio.h>
 
 int main()
 {
 
-    int arr[] = {202, 56, 90, 3, 43, 92, 102, 22, 36, 14};
-    // int arr[] = {5, 3, 4, 1, 2, 0, 111};
-    // int arr[] = {64, 25, 12, 22, 11};
-    int len = sizeof arr / sizeof arr[0];
-
-    for (int i = 0; i < len; i++)
-    {
+    int x[] = {1, 2, 3, 4, 5};
 
 
-        for (int j = 0; j < len; j++)
-        {
 
-            printf("(%d)",j);
-
-            // if (minNumber > arr[j])
-            // {
-            //     minNumber = arr[j];
-            //     minIndex = j;
-            // }
-        }
-
-        // printf("min number :%d - min index: %d \n", minNumber, minIndex);
-
-
-        // printf(" ---- %d ---- \n", i);
+    for (int a = 0;a<5;a++){
+        printf("%d",a);
     }
-
-    // for (int i = 0; i < len; i++)
-    // {
-    //     printf("-> %d ", arr[i]);
-    // }
-    printf("\n");
 }

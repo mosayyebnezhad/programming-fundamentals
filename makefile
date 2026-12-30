@@ -4,3 +4,4 @@ run:
 
 build:
 	gcc main.c -o app
+
